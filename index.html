@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="description" content="Deep Thought AI is the personal technology practice of Aaron Brown, an AI-augmented systems architect exploring how artificial intelligence can assist with software development, systems architecture, and modern engineering workflows." />
+<meta name="keywords" content="AI augmented development, AI systems architect, AI assisted programming, software architecture, AI engineering workflow, Cursor development environment, modern software systems"/>
+<meta name="author" content="Aaron Brown" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+<title>Deep Thought AI | AI-Augmented Systems Architecture</title>
+
+<!--Fav and touch icons-->
+<link rel="shortcut icon" href="favicon.png" type="image/png">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="favicon.png">
+
+<!--google web font-->
+<link href='http://fonts.googleapis.com/css?family=Raleway:400,600,700' rel='stylesheet' type='text/css'>
+
+<!--style sheet-->
+<link rel="stylesheet" media="screen" href="vendor_theme/css/bootstrap.css"/>
+<link rel="stylesheet" media="screen" href="vendor_theme/css/bootstrap-responsive.css"/>
+<link rel="stylesheet" media="screen" href="vendor_theme/css/style.css"/>
+
+<!--jquery libraries / others are at the bottom-->
+<script type="text/javascript" src="vendor_theme/js/jquery-1.9.1.min.js"></script>
+<script src="vendor_theme/js/modernizr.js" type="text/javascript"></script>
+
+<!--elastislide carousel script starts-->
+<link rel="stylesheet" media="screen" href="vendor_theme/css/elastislide.css"/>
+<script type="text/javascript" src="vendor_theme/js/jquery.elastislide.js"></script>
+<script type="text/javascript">
+$(document).ready(function() {
+$('#carousel').elastislide({
+		imageW 		: 300,
+		margin		: 20,
+		border		: 0,
+		easing		: 'easeInBack'
+});
+});
+</script>
+<!--elastislide carousel script ends-->
+
+<!--prettyphoto scripts starts-->
+<link rel="stylesheet" media="screen" href="vendor_theme/css/prettyPhoto.css"/>
+<script src="vendor_theme/js/jquery.prettyPhoto.js" type="text/javascript"></script>
+<script type="text/javascript">
+$(document).ready(function() {	
+		$('a[data-rel]').each(function() {
+		$(this).attr('rel', $(this).data('rel'));
+		});
+		$("a[rel^='prettyPhoto[gallery1]']").prettyPhoto({
+		animation_speed: 'fast',
+		slideshow: 5000,
+		autoplay_slideshow: false,
+		opacity: 0.80,
+		show_title: false,
+		theme: 'pp_default',
+		overlay_gallery: false,
+		social_tools: false,
+		changepicturecallback: function(){
+		var $pp = $('.pp_default');
+		if( parseInt( $pp.css('left') ) < 0 ){
+		$pp.css('left', 0 );
+		}
+		}
+		});	
+});
+</script>
+<!--prettyphoto scripts ends-->
+
+<!--flexslider CSS kept for hero static layout (no slider JS - hero is static)-->
+<link rel="stylesheet" media="screen" href="vendor_theme/css/flexslider.css"/>
+<style>
+/* smooth scroll for in-page anchor links */
+html { scroll-behavior: smooth; }
+/* hero: single static block, no sliding - reuse same look as former #slider .slides h2 */
+#slider-bg #hero-static h2 {
+	font-size: 38px;
+	color: #44b1d9;
+	font-weight: 700;
+	line-height: 1.1em;
+	text-align: left;
+	margin-bottom: 20px;
+	margin-top: 10px;
+}
+#hero-static { margin: 0; }
+/* thumb links: preserve vendor .thumb-text look when used as <a> */
+#thumb-slider a.thumb-text { text-decoration: none; display: block; color: inherit; }
+#thumb-slider a.thumb-text:hover { color: #fff; }
+/* space above the section title */
+.section-sep { margin-top: 3rem; padding-top: 2.5rem; }
+/* workflow SVG: force white to match other thumb icons (same palette) */
+#thumb-slider img.thumb-icon-svg { filter: brightness(0) invert(1); }
+@media only screen and (max-width: 767px) {
+	#slider-bg #hero-static h2 { font-size: 26px; margin-top: 0; }
+}
+</style>
+
+</head>
+<body>
+
+<!-- content starts
+================================================== -->
+<section id="content" class="clearfix"> 
+    
+    <!--hero: static (no sliding), first slide only-->
+    <div id="slider-bg">
+        <div class="container">
+            <div class="row content-top"> 
+                
+                <div class="span12">
+                    <div id="hero-static" class="hero-static">
+                        <div class="row">
+                            <div class="span6">
+                                <h2>Deep Thought AI</h2>
+                                <p><strong>Aaron Brown</strong><br/>AI‑Augmented Systems Architect</p>
+                                <p>Deep Thought AI represents a personal technology practice built around the idea that modern software systems can be designed and built with artificial intelligence acting as a daily collaborator. <br /><br />This site exists as a simple explanation of what that means and the kind of work it enables.</p>
+                            </div>
+                            <div class="span6"> <img src="vendor_theme/img/preview/tab-slide1.png" alt="Deep Thought AI"/> </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!--hero thumb links: vendor theme structure/classes for exact styling, links to #practice-->
+                <div class="span12">
+                    <div id="thumb-slider" class="flexslider">
+                        <ul class="slides">
+                            <li>
+                                <a href="#practice" class="thumb-text clearfix"><img src="vendor_theme/img/icons/slider-tab-icon1.png" width="64" height="64" alt=""><p>Deep Thought AI</p></a>
+                            </li>
+                            <li>
+                                <a href="#practice" class="thumb-text clearfix"><img src="vendor_theme/img/icons/slider-tab-icon2.png" width="64" height="64" alt=""><p>AI-Augmented Development</p></a>
+                            </li>
+                            <li>
+                                <a href="#practice" class="thumb-text clearfix"><img src="vendor_theme/img/icons/icon1-desktop.png" width="64" height="64" alt=""><p>Systems Architecture</p></a>
+                            </li>
+                            <li>
+                                <a href="#practice" class="thumb-text clearfix"><img src="vendor_theme/img/icons/workflow-icon.svg" width="64" height="64" alt="" class="thumb-icon-svg"><p>Modern Workflows</p></a>
+                            </li>
+                            <li>
+                                <a href="#practice" class="thumb-text clearfix"><img src="vendor_theme/img/icons/slider-tab-icon5.png" width="64" height="64" alt=""><p>From Idea to System</p></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <!--hero ends-->
+    
+    <div class="container"> 
+        
+        <!--former slides 2-5 content: now in page body-->
+        <div id="definition" class="row">
+            <div class="span12">
+                <h3 class="heading-icon clearfix"><img src="vendor_theme/img/icons/heading-icon-1.png" width="40" height="40" alt="" class="icon-small-bg"> AI as a powerful tool</h3>
+                <p>Artificial intelligence is not the product being sold. Instead, it is a powerful tool used alongside human experience, curiosity, and engineering discipline to research problems, design systems, and build real working solutions.</p>
+                <div class="spacer-20px"></div>
+                <h3 class="heading-icon clearfix"><img src="vendor_theme/img/icons/heading-icon-blocks.png" width="40" height="40" alt="" class="icon-small-bg"> Human insight &amp; machine intelligence</h3>
+                <p>The result is a new style of engineering where human insight and machine intelligence work together to build modern software systems.</p>
+                <div class="spacer-20px"></div>
+                <h3 class="heading-icon clearfix"><img src="vendor_theme/img/icons/heading-icon-2.png" width="40" height="40" alt="" class="icon-small-bg"> From idea to working system</h3>
+                <p>The human engineer still defines the vision and the final decisions—but AI dramatically accelerates the path from idea to working system.</p>
+            </div>
+        </div>
+        
+       
+        <!--Section 4: What Is An AI‑Augmented Systems Architect-->
+        <div id="practice" class="row section-sep">
+            <div class="span12">
+                <h1>What Is An AI‑Augmented Systems Architect</h1>
+                <p>An AI‑augmented systems architect is someone who designs and builds technology systems while working side‑by‑side with artificial intelligence tools.</p>
+                <p>Instead of treating AI as a standalone product or service, AI becomes a partner in the engineering process.</p>
+                <p>Artificial intelligence assists with research, problem solving, architecture planning, software development, documentation, and experimentation. The human engineer still defines the vision, the architecture, and the final decisions, but AI dramatically accelerates the path from idea to working system.</p>
+                <p>This approach allows a single engineer to explore complex systems much faster than traditional development workflows.</p>
+                <p>The result is a new style of engineering where human insight and machine intelligence work together to build modern software systems.</p>
+            </div>
+        </div>
+        <!--Section 4 ends--> 
+        
+        <!--spacer here-->
+        <div class="spacer-40px"></div>
+        
+        <!--carousel starts-->
+        <div id="areas" class="row">
+            <div class="span12"> 
+                
+                <h4 class="heading-icon clearfix"><img src="vendor_theme/img/icons/heading-icon-1.png" width="40" height="40" alt="" class="icon-small-bg"> What This Looks Like In Practice</h4>
+                
+                <div id="carousel" class="es-carousel-wrapper">
+                    <div class="es-carousel">
+                        <ul>
+                            <li>
+                                <div class="folio-thumb"><img src="vendor_theme/img/dreamstime.jpg" alt="" /> <a href="vendor_theme/img/dreamstime.jpg" data-rel="prettyPhoto[gallery1]" title="What This Looks Like In Practice" class="icon-zoom"></a></div>
+                                <h5>System design &amp; practical development</h5>
+                                <p>Working as an AI‑augmented systems architect involves a combination of system design, experimentation, and practical development.</p>
+                            </li>
+                            <li>
+                                <div class="folio-thumb"><img src="vendor_theme/img/AI_Assist.png" alt="" /> <a href="vendor_theme/img/AI_Assist.png" data-rel="prettyPhoto[gallery1]" title="What This Looks Like In Practice" class="icon-zoom"></a></div>
+                                <h5>AI throughout the process</h5>
+                                <p>Artificial intelligence is used continuously throughout the engineering process.</p>
+                            </li>
+                            <li>
+                                <div class="folio-thumb"><img src="vendor_theme/img/System-Development-Life-Cycle.png" alt="" /> <a href="vendor_theme/img/System-Development-Life-Cycle.png" data-rel="prettyPhoto[gallery1]" title="What This Looks Like In Practice" class="icon-zoom"></a></div>
+                                <h5>Architecture, code &amp; research</h5>
+                                <p>AI tools assist with architecture exploration, writing and reviewing code, researching technologies, generating ideas, and solving technical challenges.</p>
+                            </li>
+                            <li>
+                                <div class="folio-thumb"><img src="vendor_theme/img/Rapid-Prototyping.jpg" alt="" /> <a href="vendor_theme/img/Rapid-Prototyping.jpg" data-rel="prettyPhoto[gallery1]" title="What This Looks Like In Practice" class="icon-zoom"></a></div>
+                                <h5>Cursor &amp; rapid iteration</h5>
+                                <p>Modern development environments such as Cursor allow AI to work directly alongside the engineer during software development. This enables rapid iteration and experimentation that would normally require a much larger team.</p>
+                            </li>
+                            <li>
+                                <div class="folio-thumb"><img src="vendor_theme/img/force_multiple.jpeg" alt="" /> <a href="vendor_theme/img/force_multiple.jpeg" data-rel="prettyPhoto[gallery1]" title="What This Looks Like In Practice" class="icon-zoom"></a></div>
+                                <h5>Force multiplier for complex systems</h5>
+                                <p>This approach is particularly effective when building complex or evolving systems. AI becomes a force multiplier that allows ideas to be tested quickly and refined continuously.</p>
+                            </li>
+                            <li>
+                                <div class="folio-thumb"><img src="vendor_theme/img/amplify.jpg" alt="" /> <a href="vendor_theme/img/amplify.jpg" data-rel="prettyPhoto[gallery1]" title="What This Looks Like In Practice" class="icon-zoom"></a></div>
+                                <h5>Amplify the engineer</h5>
+                                <p>The goal is not to automate engineering. The goal is to amplify the capabilities of the engineer.</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+        <!--carousel ends--> 
+        
+        <!--spacer here-->
+        <div class="spacer-40px"></div>
+        
+        <!--row starts: title + intro full width, then lists left / image right -->
+        <div id="tools" class="row"> 
+            <div class="span12">
+                <h4 class="heading-icon clearfix"><img src="vendor_theme/img/icons/heading-icon-2.png" width="40" height="40" alt="" class="icon-small-bg"> Technology And Tools</h4>
+                <p>Modern AI‑augmented development relies on a combination of human expertise and powerful development tools.</p>
+            </div>
+        </div>
+        <div class="row">
+            <ul class="span4 list-checkmark">
+                <li>ChatGPT for research, analysis, and problem solving</li>
+                <li>Cursor integrates AI into the coding process</li>
+                <li>Work interactively with AI while building systems</li>
+            </ul>
+            <ul class="span4 list-checkmark">
+                <li>GitHub for version control and collaboration</li>
+                <li>Deployment of static sites and applications</li>
+                <li>Concept to working implementation, quickly</li>
+            </ul>
+            <div class="span4"><img src="vendor_theme/img/gpt-cursor.jpg" alt=""></div>
+        </div>
+        <!--row ends--> 
+        
+    </div>
+            <!--spacer here-->
+            <div class="spacer-40px"></div>
+</section>
+<!-- content ends
+================================================== --> 
+
+<!-- footer starts
+================================================== -->
+<footer id="footer" class="clearfix">
+    <div class="container"> 
+        
+        <div class="row"> 
+            
+            <div class="span4">
+                <h5>About Deep Thought AI</h5>
+                <p>This site explores how artificial intelligence assists with software development, systems architecture, and modern engineering workflows.</p>
+            </div>
+            
+            <div class="span4">
+                <h5>Get in touch</h5>
+                <ul class="list-info">
+                    <li><img src="vendor_theme/img/icons/icon-18-address.png" alt="icon" style="margin-bottom:30px;">Deep Thought AI<br/>
+                        Collingwood, Ontario Canada</li>
+                </ul>
+            </div>
+            
+            <div class="span4">
+                <h5>&nbsp;</h5>
+                <ul class="list-info">
+                    <li><img src="vendor_theme/img/icons/icon-18-mail.png" alt="icon"><a href="#">aaron@deepthoughtai.ca</a></li>
+                    <li><img src="vendor_theme/img/icons/icon-18-mail.png" alt="icon"><a href="#">contact@orchardrms.ca</a></li>
+                </ul>
+            </div>
+            
+        </div>
+        
+    </div>
+</footer>
+<!-- footer ends
+================================================== --> 
+
+<!-- copyright starts
+================================================== -->
+<section id="copyright" class="clearfix">
+    <div class="container">
+        <div class="row">
+            <div class="span12">
+                <p> © Copyright 2026</p>
+                
+                <ul class="copyright-menu">
+                    <li><a href="#hero-static">Deep Thought AI</a></li>
+                    <li><a href="#definition">AI as a powerful tool</a></li>
+                    <li><a href="#practice">AI-Augmented Systems Architect</a></li>
+                    <li><a href="#areas">In Practice</a></li>
+                    <li><a href="#tools">Technology &amp; Tools</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+                </ul>
+                
+            </div>
+        </div>
+    </div>
+</section>
+<!-- copyright ends
+================================================== --> 
+
+<script src="vendor_theme/js/bootstrap.js" type="text/javascript" ></script> 
+<script src="vendor_theme/js/jquery.easing.1.3.js" type="text/javascript" ></script> 
+<script src="vendor_theme/js/selectnav.js" type="text/javascript" ></script> 
+<script src="vendor_theme/js/custom.js" type="text/javascript" ></script>
+</body>
+</html>
